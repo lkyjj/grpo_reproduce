@@ -1,0 +1,12 @@
+gsm8k/
+Qwen2.5-1.5B-Instruct/
+Qwen2.5-3B-Instruct/
+Qwen2.5-7B-Instruct/
+checkpoints/
+lora_adapter/
+__pycache__/
+logs/
+test.py
+README_distributed.md
+ds_config_bak.json
+start_training.sh
